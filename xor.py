@@ -1,2 +1,6 @@
+
 def xor_bytes(a, b):
-    return bytes(x ^ y for x, y in zip(a, b))
+    resultat = []
+    for i in range(len(a)):
+        resultat.append(a[i] ^ b[i])
+    return bytes(resultat)
